@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm Fernanda Valdez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <p align="center">
-  <img src="https://img.shields.io/badge/CSE%20Undergraduate-NSU-233D5B?style=flat-square&labelColor=101B2D" alt="CSE Undergraduate at ITESM" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Engineering-233D5B?style=flat-square&labelColor=101B2D" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/ITESM%20Undergraduate-NSU-416B91?style=flat-square&labelColor=101B2D" alt="CSE Undergraduate at ITESM" />
+  <img src="https://img.shields.io/badge/Focus-Software%20Engineering-416B91?style=flat-square&labelColor=101B2D" alt="Software Engineering" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-416B91?style=flat-square&logo=linkedin&logoColor=white&labelColor=101B2D" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Mentitarol?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-416B91?style=flat-square&logo=github&logoColor=white&labelColor=101B2D" alt="Repositories" />
+    <img src="https://img.shields.io/badge/GitHub-Repositories-233D5B?style=flat-square&logo=github&logoColor=white&labelColor=101B2D" alt="Repositories" />
   </a>
   <a href="mailto:ferdivaldezg@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-416B91?style=flat-square&logo=gmail&logoColor=white&labelColor=101B2D" alt="Email" />
