@@ -11,7 +11,7 @@
   <a href="https://github.com/Mentitarol?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Repositories-416B91?style=flat-square&logo=github&logoColor=white&labelColor=101B2D" alt="Repositories" />
   </a>
-  <a href="mailto:ferdivaldezg@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ferdivaldezg@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-Contact-416B91?style=flat-square&logo=gmail&logoColor=white&labelColor=101B2D" alt="Email" />
   </a>
 </p>
