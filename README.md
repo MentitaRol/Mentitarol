@@ -2,6 +2,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/ITESM%20Undergraduate-ITESM-416B91?style=flat-square&labelColor=101B2D" alt="CSE Undergraduate at ITESM" />
   <img src="https://img.shields.io/badge/Focus-Software%20Engineering-416B91?style=flat-square&labelColor=101B2D" alt="Software Engineering" />
+  <img src="https://komarev.com/ghpvc/?username=Mentitarol&label=Profile%20views&color=101B2D&style=plastic?" alt="Mentitarol" height=25px, width=160px/> 
 </p>
 
 <p align="center">
@@ -15,3 +16,4 @@
     <img src="https://img.shields.io/badge/Email-Contact-416B91?style=flat-square&logo=gmail&logoColor=white&labelColor=101B2D" alt="Email" />
   </a>
 </p>
+
