@@ -6,12 +6,12 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fernanda-valdezg/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-416B91?style=flat-square&logo=linkedin&logoColor=white&labelColor=101B2D" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-416B91?style=flat-square&logo=linkedin&logoColor=white&labelColor=233D5B" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Mentitarol?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-233D5B?style=flat-square&logo=github&logoColor=white&labelColor=101B2D" alt="Repositories" />
+    <img src="https://img.shields.io/badge/GitHub-Repositories-416B91?style=flat-square&logo=github&logoColor=white&labelColor=233D5B" alt="Repositories" />
   </a>
   <a href="mailto:ferdivaldezg@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-416B91?style=flat-square&logo=gmail&logoColor=white&labelColor=101B2D" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-416B91?style=flat-square&logo=gmail&logoColor=white&labelColor=233D5B" alt="Email" />
   </a>
 </p>
