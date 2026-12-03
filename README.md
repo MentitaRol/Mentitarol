@@ -91,6 +91,7 @@ I enjoy turning ideas into practical solutions, exploring new technologies, and 
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ## 🧮 &nbsp; Github Stat
+![Mentita's github stats](https://github-vercel-deployment-seven.vercel.app/api?username=Mentitarol&show_icons=true&theme=github_dark_dimmed&rank_icon=github)
 
 <a href="https://github.com/bindian0509/bindian0509">
   <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mentitarol&theme=github_dark&hide_border=true)](https://github.com/bindian0509" alt="Mentitarol GitHub Stats Graph"/>
