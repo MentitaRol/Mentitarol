@@ -89,3 +89,15 @@ I enjoy turning ideas into practical solutions, exploring new technologies, and 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## 🧮 &nbsp; Github Stat
+
+<a href="https://github.com/bindian0509/bindian0509">
+  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mentitarol&theme=github_dark&hide_border=true)](https://github.com/bindian0509" alt="Mentitarol GitHub Stats Graph"/>
+</a>
+<br><br>
+<img align="center" src="https://github-readme-stats.vercel.app/api?username=Mentitarol&show_icons=true&theme=github_dark&show_icons=true&layout=compact&hide_rank=false" alt="Mentitarol"  />
+<br><br>
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mentitarol&layout=compact&theme=github_dark&show_icons=true" alt="Mentitarol" />
+</div>
+
