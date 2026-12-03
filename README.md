@@ -104,3 +104,6 @@ I enjoy turning ideas into practical solutions, exploring new technologies, and 
   </table>
 </p>
 
+<p align="center">
+  <img src="https://github-vercel-deployment-seven.vercel.app/api/top-langs?username=Mentitarol&show_icons=true&locale=en&layout=compact&langs_count=11&theme=github_dark_dimmed" alt="Mentitarol Top Languages" />
+</p>
