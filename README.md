@@ -28,7 +28,7 @@ I enjoy turning ideas into practical solutions, exploring new technologies, and 
   - Strengthening my foundations in Data Structures and Algorithms
   - Typescript
   - Cibersecurity
-  - oftware Design
-- 🤔 I’m currently open to: Internship opportunities, collaborative projects, and new challenges where I can grow as a software developer, <a href="https://docs.google.com/document/d/1cFqkxXJ5VJyj4swZ1cEjU8NMmoT9dI8G_xBRYW8VDo8/edit?usp=sharing">LINK TO MY RESUME!</a>.</li>
+  - Software Design
+- 🤔 I’m currently open to: Internship opportunities, collaborative projects, and new challenges, <a href="https://docs.google.com/document/d/1cFqkxXJ5VJyj4swZ1cEjU8NMmoT9dI8G_xBRYW8VDo8/edit?usp=sharing">LINK TO MY RESUME!</a>.</li>
 - ✔ Ask me about anything, I am happy to help, only if the ball is in my court!😉<br>
 - Outside of tech, I enjoy photography 📷, painting and sketching 🎨, listening to music 🎵, and exploring nature 🌿.
