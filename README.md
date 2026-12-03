@@ -95,9 +95,4 @@ I enjoy turning ideas into practical solutions, exploring new technologies, and 
 <a href="https://github.com/bindian0509/bindian0509">
   <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mentitarol&theme=github_dark&hide_border=true)](https://github.com/bindian0509" alt="Mentitarol GitHub Stats Graph"/>
 </a>
-<br><br>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Mentitarol&show_icons=true&theme=github_dark&show_icons=true&layout=compact&hide_rank=false" alt="Mentitarol"  />
-<br><br>
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mentitarol&layout=compact&theme=github_dark&show_icons=true" alt="Mentitarol" />
-</div>
 
