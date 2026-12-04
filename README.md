@@ -18,7 +18,7 @@
 
 ## ***About me***
 
-<img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
+<img align="right" width=300px margin-right=50px alt="Me" src="gif.gif" />
 
 I'm an undergraduate Computational Technologies Engineering student at Tecnológico de Monterrey (ITESM) with a passion for software development, technology, and continuous learning.
 
