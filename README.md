@@ -33,6 +33,8 @@ I enjoy turning ideas into practical solutions, exploring new technologies, and 
 - ✔ Ask me about anything, I am happy to help, only if the ball is in my court!😉<br>
 - Outside of tech, I enjoy photography 📷, painting and sketching 🎨, listening to music 🎵, and exploring nature 🌿.
 
+</br>
+
 ## 🛠 &nbsp;Tech Stack
 
 #### 🔧 Languages
